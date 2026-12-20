@@ -1,9 +1,10 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>rmw_fastrtps_cpp</name>
+  <name>rmw_fastdds_cpp</name>
   <version>9.6.3</version>
   <description>Implement the ROS middleware interface using eProsima FastRTPS static code generation in C++.</description>
+  <replace>rmw_fastrtps_cpp</replace>
 
   <maintainer email="geoff@openrobotics.org">Geoffrey Biggs</maintainer>
   <maintainer email="sloretz@openrobotics.org">Shane Loretz</maintainer>
